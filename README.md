@@ -150,4 +150,4 @@ Released under the MIT License. Feel free to use and contribute!
 
 ---
 
-❤ Built with care by Aditya . Happy traveling & coding!
+❤ Built with care by Atharva . Happy traveling & coding!
