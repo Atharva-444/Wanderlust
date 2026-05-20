@@ -1,6 +1,5 @@
-if(process.env.NODE_ENV != "production"){
-    require('dotenv').config();
-}
+require("dotenv").config();
+
 
 const express = require("express");
 const app = express();
@@ -107,6 +106,9 @@ app.use("/listings", listingsRouter);
 app.use("/listings/:id/reviews",reviewsRouter);
 app.use("/", userRouter);
 
+app.get("/", (req, res) => {
+    res.redirect("/listings");
+});
 
 // app.get("/testListing", async (req,res)=>{
 //     let sampleListing = new Listing({
